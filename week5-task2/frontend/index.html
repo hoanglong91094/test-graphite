@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modern Software Dev Starter</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Modern Software Dev Starter</h1>
+
+      <section>
+        <h2>Notes</h2>
+        <form id="note-form">
+          <input id="note-title" placeholder="Title" required />
+          <input id="note-content" placeholder="Content" required />
+          <button type="submit">Add</button>
+        </form>
+
+        <div id="search-bar">
+          <input id="search-query" placeholder="Search notes..." />
+          <select id="search-sort">
+            <option value="created_desc">Newest first</option>
+            <option value="title_asc">Title A–Z</option>
+          </select>
+          <button id="search-btn" type="button">Search</button>
+          <button id="clear-btn" type="button">Clear</button>
+        </div>
+        <p id="search-result-count"></p>
+
+        <ul id="notes"></ul>
+
+        <div id="pagination">
+          <button id="prev-page" type="button" disabled>&#8592; Prev</button>
+          <span id="page-info"></span>
+          <button id="next-page" type="button" disabled>Next &#8594;</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>Action Items</h2>
+        <form id="action-form">
+          <input id="action-desc" placeholder="Description" required />
+          <button type="submit">Add</button>
+        </form>
+        <ul id="actions"></ul>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
